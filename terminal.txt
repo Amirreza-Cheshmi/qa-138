@@ -1,0 +1,432 @@
+PS C:\Users\S6-14\qa-138> python -m pytest
+====================================== test session starts ======================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-14\qa-138
+collected 0 items / 1 error
+
+============================================ ERRORS =============================================
+_______________________________ ERROR collecting test_parking.py ________________________________
+ImportError while importing test module 'C:\Users\S6-14\qa-138\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import is_valid_code, pariking_fee
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+==================================== short test summary info ==================================== 
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================= 1 error in 0.21s ======================================== 
+PS C:\Users\S6-14\qa-138> python -m pytest
+====================================== test session starts ======================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-14\qa-138
+collected 0 items / 1 error
+
+============================================ ERRORS =============================================
+_______________________________ ERROR collecting test_parking.py ________________________________ 
+ImportError while importing test module 'C:\Users\S6-14\qa-138\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import is_valid_code, pariking_fee
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+==================================== short test summary info ==================================== 
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================= 1 error in 0.21s ======================================== 
+PS C:\Users\S6-14\qa-138> python -m pytest
+====================================== test session starts ======================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-14\qa-138
+collected 0 items / 1 error
+
+============================================ ERRORS =============================================
+_______________________________ ERROR collecting test_parking.py ________________________________ 
+ImportError while importing test module 'C:\Users\S6-14\qa-138\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import pariking_fee
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+==================================== short test summary info ==================================== 
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================= 1 error in 0.22s ======================================== 
+PS C:\Users\S6-14\qa-138> python -m pytest
+====================================== test session starts ======================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-14\qa-138
+collected 0 items / 1 error
+
+============================================ ERRORS =============================================
+_______________________________ ERROR collecting test_parking.py ________________________________ 
+ImportError while importing test module 'C:\Users\S6-14\qa-138\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import pariking_fee
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+==================================== short test summary info ==================================== 
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================= 1 error in 0.21s ======================================== 
+PS C:\Users\S6-14\qa-138> python -m pytest
+====================================== test session starts ======================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-14\qa-138
+collected 0 items / 1 error
+
+============================================ ERRORS =============================================
+_______________________________ ERROR collecting test_parking.py ________________________________ 
+ImportError while importing test module 'C:\Users\S6-14\qa-138\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import pariking_fee
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+==================================== short test summary info ==================================== 
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================= 1 error in 0.21s ======================================== 
+PS C:\Users\S6-14\qa-138> python -m pytest
+====================================== test session starts ======================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-14\qa-138
+collected 0 items / 1 error
+
+============================================ ERRORS =============================================
+_______________________________ ERROR collecting test_parking.py ________________________________ 
+ImportError while importing test module 'C:\Users\S6-14\qa-138\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import pariking_fee
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+==================================== short test summary info ==================================== 
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================= 1 error in 0.21s ======================================== 
+PS C:\Users\S6-14\qa-138> python -m pytest
+====================================== test session starts ======================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-14\qa-138
+collected 0 items / 1 error
+
+============================================ ERRORS =============================================
+_______________________________ ERROR collecting test_parking.py ________________________________ 
+ImportError while importing test module 'C:\Users\S6-14\qa-138\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import pariking_fee
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+==================================== short test summary info ==================================== 
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================= 1 error in 0.21s ======================================== 
+PS C:\Users\S6-14\qa-138> python -m pytest
+====================================== test session starts ======================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-14\qa-138
+collected 0 items / 1 error
+
+============================================ ERRORS =============================================
+_______________________________ ERROR collecting test_parking.py ________________________________ 
+ImportError while importing test module 'C:\Users\S6-14\qa-138\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import pariking_fee
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+==================================== short test summary info ==================================== 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================= 1 error in 0.21s ======================================== 
+PS C:\Users\S6-14\qa-138> git add .
+PS C:\Users\S6-14\qa-138> git commit -m "138 -add parking and test_parking"
+[feature/138-tests 5cfbb48] 138 -add parking and test_parking
+ 4 files changed, 31 insertions(+), 7 deletions(-)
+ create mode 100644 __pycache__/parking.cpython-314.pyc
+ create mode 100644 __pycache__/test_parking.cpython-314-pytest-9.2.0.pyc
+ rename parking.py => parking_p.py (68%)
+ create mode 100644 test_parking.py
+PS C:\Users\S6-14\qa-138> python -m pytest
+====================================== test session starts ======================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-14\qa-138
+collected 5 items
+
+test_parking.py EEEEE                                                                      [100%]
+
+============================================ ERRORS ============================================= 
+_____________________________ ERROR at setup of test_free_hours_138 _____________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 4
+  def test_free_hours_138(free_hours):
+E       fixture 'free_hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:4
+______________________________ ERROR at setup of test_4_hours_138 _______________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 8
+  def test_4_hours_138(hours):
+E       fixture 'hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:8
+___________________________ ERROR at setup of test_freemin_hours_138 ____________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 11
+  def test_freemin_hours_138(freemin_hours):
+E       fixture 'freemin_hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:11
+___________________________ ERROR at setup of test_freemax_hours_138 ____________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 20
+  def test_freemax_hours_138(freemax_hours):
+E       fixture 'freemax_hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:20
+______________________________ ERROR at setup of test_special_138 _______________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 23
+  def test_special_138(hours):
+E       fixture 'hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:23
+==================================== short test summary info ==================================== 
+ERROR test_parking.py::test_free_hours_138
+ERROR test_parking.py::test_4_hours_138
+ERROR test_parking.py::test_freemin_hours_138
+ERROR test_parking.py::test_freemax_hours_138
+ERROR test_parking.py::test_special_138
+======================================= 5 errors in 0.07s ======================================= 
+PS C:\Users\S6-14\qa-138> python -m pytest
+====================================== test session starts ======================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-14\qa-138
+collected 5 items
+
+test_parking.py EEEEE                                                                      [100%] 
+
+============================================ ERRORS ============================================= 
+_____________________________ ERROR at setup of test_free_hours_138 _____________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 4
+  def test_free_hours_138(free_hours):
+E       fixture 'free_hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:4
+______________________________ ERROR at setup of test_4_hours_138 _______________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 8
+  def test_4_hours_138(hours):
+E       fixture 'hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:8
+___________________________ ERROR at setup of test_freemin_hours_138 ____________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 11
+  def test_freemin_hours_138(freemin_hours):
+E       fixture 'freemin_hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:11
+___________________________ ERROR at setup of test_freemax_hours_138 ____________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 20
+  def test_freemax_hours_138(freemax_hours):
+E       fixture 'freemax_hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:20
+______________________________ ERROR at setup of test_special_138 _______________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 23
+  def test_special_138(hours):
+E       fixture 'hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:23
+==================================== short test summary info ==================================== 
+ERROR test_parking.py::test_free_hours_138
+ERROR test_parking.py::test_4_hours_138
+ERROR test_parking.py::test_freemin_hours_138
+ERROR test_parking.py::test_freemax_hours_138
+ERROR test_parking.py::test_special_138
+======================================= 5 errors in 0.06s ======================================= 
+PS C:\Users\S6-14\qa-138> python -m pytest
+====================================== test session starts ======================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-14\qa-138
+collected 5 items                                                                                 
+
+test_parking.py EEEEE                                                                      [100%]
+
+============================================ ERRORS ============================================= 
+_____________________________ ERROR at setup of test_free_hours_138 _____________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 4
+  def test_free_hours_138(free_hours):
+E       fixture 'free_hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:4
+______________________________ ERROR at setup of test_4_hours_138 _______________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 8
+  def test_4_hours_138(hours):
+E       fixture 'hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:8
+___________________________ ERROR at setup of test_freemin_hours_138 ____________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 11
+  def test_freemin_hours_138(freemin_hours):
+E       fixture 'freemin_hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:11
+___________________________ ERROR at setup of test_freemax_hours_138 ____________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 20
+  def test_freemax_hours_138(freemax_hours):
+E       fixture 'freemax_hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:20
+______________________________ ERROR at setup of test_special_138 _______________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 23
+  def test_special_138(hours):
+E       fixture 'hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:23
+==================================== short test summary info ==================================== 
+ERROR test_parking.py::test_free_hours_138
+ERROR test_parking.py::test_4_hours_138
+ERROR test_parking.py::test_freemin_hours_138
+ERROR test_parking.py::test_freemax_hours_138
+ERROR test_parking.py::test_special_138
+======================================= 5 errors in 0.06s ======================================= 
+PS C:\Users\S6-14\qa-138> python -m pytest
+====================================== test session starts ======================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-14\qa-138
+collected 5 items                                                                                 
+
+test_parking.py EEEEE                                                                      [100%]
+
+============================================ ERRORS ============================================= 
+_____________________________ ERROR at setup of test_free_hours_138 _____________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 4
+  def test_free_hours_138(free_hours):
+E       fixture 'free_hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:4
+______________________________ ERROR at setup of test_4_hours_138 _______________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 8
+  def test_4_hours_138(hours):
+E       fixture 'hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:8
+___________________________ ERROR at setup of test_freemin_hours_138 ____________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 11
+  def test_freemin_hours_138(freemin_hours):
+E       fixture 'freemin_hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:11
+___________________________ ERROR at setup of test_freemax_hours_138 ____________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 20
+  def test_freemax_hours_138(freemax_hours):
+E       fixture 'freemax_hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:20
+______________________________ ERROR at setup of test_special_138 _______________________________ 
+file C:\Users\S6-14\qa-138\test_parking.py, line 23
+  def test_special_138(hours):
+E       fixture 'hours' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml>       use 'pytest --fixtures [testpath]' for help on them.
+
+C:\Users\S6-14\qa-138\test_parking.py:23
+==================================== short test summary info ==================================== 
+ERROR test_parking.py::test_free_hours_138
+ERROR test_parking.py::test_4_hours_138
+ERROR test_parking.py::test_freemin_hours_138
+ERROR test_parking.py::test_freemax_hours_138
+ERROR test_parking.py::test_special_138
+======================================= 5 errors in 0.05s ======================================= 
+PS C:\Users\S6-14\qa-138> git commit -m "138 -add edit"
+On branch feature/138-tests
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   test_parking.py
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        __pycache__/parking_p.cpython-314.pyc
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\S6-14\qa-138> git commit -am "138 -add edit"
+ 2 files changed, 2 insertions(+), 3 deletions(-)
+PS C:\Users\S6-14\qa-138> git push
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature/138-tests
+
+To have this happen automatically for branches without a tracking
+
+PS C:\Users\S6-14\qa-138> git branch
+* feature/138-tests
+  main
+PS C:\Users\S6-14\qa-138> git push feature/138-tests
+fatal: 'feature/138-tests' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+PS C:\Users\S6-14\qa-138> git push -u origin --all
+Enumerating objects: 16, done.
+Counting objects: 100% (16/16), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (15/15), done.
+Writing objects: 100% (15/15), 4.07 KiB | 594.00 KiB/s, done.
+Total 15 (delta 5), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (5/5), done.
+remote:
+remote: Create a pull request for 'feature/138-tests' on GitHub by visiting:
+remote:      https://github.com/Amirreza-Cheshmi/qa-138/pull/new/feature/138-tests
+remote:
+To https://github.com/Amirreza-Cheshmi/qa-138.git
+ * [new branch]      feature/138-tests -> feature/138-tests
+branch 'main' set up to track 'origin/main'.
+branch 'feature/138-tests' set up to track 'origin/feature/138-tests'.
+PS C:\Users\S6-14\qa-138>         
